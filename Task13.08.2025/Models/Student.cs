@@ -10,7 +10,7 @@ namespace Task13._08._2025.Models
         string _name;
         string _surname;
        
-        public String Name
+        public string Name //nedense string in birinci herfi boyuk dusmusdu duzeltdim))
         { get
             {
                 return _name;
@@ -22,7 +22,7 @@ namespace Task13._08._2025.Models
                 _name = value.Capitalize();
             }
         }
-        public String Surname
+        public string Surname //nedense string in birinci herfi boyuk dusmusdu duzeltdim))
         {
             get
             {
