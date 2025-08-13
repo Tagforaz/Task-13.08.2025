@@ -10,7 +10,7 @@ namespace Task13._08._2025.Utilities_Extensions
     {
         public static string Capitalize(this string value)
         {
-            return value.Substring(0, 1).ToUpper() + value.Substring(1).ToLower();
+            return value.Substring(0,1).ToUpper() + value.Substring(1).ToLower();
         }
         public static bool CheckName(this string name)
         {

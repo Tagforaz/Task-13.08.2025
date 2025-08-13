@@ -3,10 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task13.08.2025\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{3D89996D-F5F8-4048-945F-9377D1C7217E}|Task13.08.2025\\Task13.08.2025.csproj|c:\\users\\tagforaz\\desktop\\pb306\\task13.08.2025\\task13.08.2025\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3D89996D-F5F8-4048-945F-9377D1C7217E}|Task13.08.2025\\Task13.08.2025.csproj|solutionrelative:task13.08.2025\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{3D89996D-F5F8-4048-945F-9377D1C7217E}|Task13.08.2025\\Task13.08.2025.csproj|c:\\users\\tagforaz\\desktop\\pb306\\task13.08.2025\\task13.08.2025\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3D89996D-F5F8-4048-945F-9377D1C7217E}|Task13.08.2025\\Task13.08.2025.csproj|solutionrelative:task13.08.2025\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -17,6 +13,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{3D89996D-F5F8-4048-945F-9377D1C7217E}|Task13.08.2025\\Task13.08.2025.csproj|c:\\users\\tagforaz\\desktop\\pb306\\task13.08.2025\\task13.08.2025\\utilities,extensions\\icodeacademy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{3D89996D-F5F8-4048-945F-9377D1C7217E}|Task13.08.2025\\Task13.08.2025.csproj|solutionrelative:task13.08.2025\\utilities,extensions\\icodeacademy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D89996D-F5F8-4048-945F-9377D1C7217E}|Task13.08.2025\\Task13.08.2025.csproj|c:\\users\\tagforaz\\desktop\\pb306\\task13.08.2025\\task13.08.2025\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D89996D-F5F8-4048-945F-9377D1C7217E}|Task13.08.2025\\Task13.08.2025.csproj|solutionrelative:task13.08.2025\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,11 +26,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "ICodeAcademy.cs",
               "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task13.08.2025\\Task13.08.2025\\Utilities,Extensions\\ICodeAcademy.cs",
               "RelativeDocumentMoniker": "Task13.08.2025\\Utilities,Extensions\\ICodeAcademy.cs",
@@ -43,39 +43,39 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Helper.cs",
               "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task13.08.2025\\Task13.08.2025\\Utilities,Extensions\\Helper.cs",
               "RelativeDocumentMoniker": "Task13.08.2025\\Utilities,Extensions\\Helper.cs",
               "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task13.08.2025\\Task13.08.2025\\Utilities,Extensions\\Helper.cs",
               "RelativeToolTip": "Task13.08.2025\\Utilities,Extensions\\Helper.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-13T04:46:07.17Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Student.cs",
               "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task13.08.2025\\Task13.08.2025\\Models\\Student.cs",
               "RelativeDocumentMoniker": "Task13.08.2025\\Models\\Student.cs",
               "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task13.08.2025\\Task13.08.2025\\Models\\Student.cs",
               "RelativeToolTip": "Task13.08.2025\\Models\\Student.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAcwC0AAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAACoAAABmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-13T04:31:11.382Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task13.08.2025\\Task13.08.2025\\Program.cs",
               "RelativeDocumentMoniker": "Task13.08.2025\\Program.cs",
               "ToolTip": "C:\\Users\\Tagforaz\\Desktop\\Pb306\\Task13.08.2025\\Task13.08.2025\\Program.cs",
               "RelativeToolTip": "Task13.08.2025\\Program.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAACIAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-13T04:30:14.396Z",
               "EditorCaption": ""

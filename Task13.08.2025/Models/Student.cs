@@ -40,7 +40,7 @@ namespace Task13._08._2025.Models
         {
             s_count++;
             Id = s_count;
-            Name = Name;
+            Name = Name; //Bu menasiz bir setir olub sonradan deyisiklik etmisem silmek yadimdan cixib
             Surname = surname;
             Name = name;
             GenerateEmail();
